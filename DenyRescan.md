@@ -1,6 +1,6 @@
 <span id="DenyRescan"></span>
 
-Next: [EchoMailFlavour](EchoMailFlavour#EchoMailFlavour), Previous: [DailyBundles](DailyBundles#DailyBundles), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [EchoMailFlavour](EchoMailFlavour#EchoMailFlavour), Previous: [DailyBundles](DailyBundles#DailyBundles), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

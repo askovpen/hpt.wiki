@@ -1,6 +1,6 @@
 <span id="StatLog"></span>
 
-Next: [TempInbound](TempInbound#TempInbound), Previous: [RulesDir](RulesDir#RulesDir), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [TempInbound](TempInbound#TempInbound), Previous: [RulesDir](RulesDir#RulesDir), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="CarbonKludge"></span>
 
-Next: [CarbonMove](CarbonMove#CarbonMove), Previous: [CarbonKeepSb](CarbonKeepSb#CarbonKeepSb), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [CarbonMove](CarbonMove#CarbonMove), Previous: [CarbonKeepSb](CarbonKeepSb#CarbonKeepSb), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

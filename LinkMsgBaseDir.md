@@ -1,6 +1,6 @@
 <span id="LinkMsgBaseDir"></span>
 
-Next: [NetMailFlavour](NetMailFlavour#NetMailFlavour), Previous: [LinkGrp](LinkGrp#LinkGrp), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [NetMailFlavour](NetMailFlavour#NetMailFlavour), Previous: [LinkGrp](LinkGrp#LinkGrp), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

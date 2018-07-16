@@ -1,10 +1,10 @@
 <span id="Keyword-Index"></span>
 
-Previous: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts), Up: [Top](index#Top)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](#Keyword-Index "Index")\]
+Previous: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts), Up: [Top](Home#Top)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
-HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/index#Top) in Fidoconfig manual.
+HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/Home#Top) in Fidoconfig manual.
 
 <span id="Configuration-File-Keyword-Index"></span>
 
@@ -689,4 +689,4 @@ Section
 
 ------------------------------------------------------------------------
 
-Previous: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts), Up: [Top](index#Top)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](#Keyword-Index "Index")\]
+Previous: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts), Up: [Top](Home#Top)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](#Keyword-Index "Index")\]

@@ -1,6 +1,6 @@
 <span id="LinkGrp"></span>
 
-Next: [LinkMsgBaseDir](LinkMsgBaseDir#LinkMsgBaseDir), Previous: [LinkBundleNameStyle](LinkBundleNameStyle#LinkBundleNameStyle), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [LinkMsgBaseDir](LinkMsgBaseDir#LinkMsgBaseDir), Previous: [LinkBundleNameStyle](LinkBundleNameStyle#LinkBundleNameStyle), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

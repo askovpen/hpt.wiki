@@ -1,6 +1,6 @@
 <span id="DupeBaseType"></span>
 
-Next: [DupeHistoryDir](DupeHistoryDir#DupeHistoryDir), Previous: [AreasMaxDupeAge](AreasMaxDupeAge#AreasMaxDupeAge), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [DupeHistoryDir](DupeHistoryDir#DupeHistoryDir), Previous: [AreasMaxDupeAge](AreasMaxDupeAge#AreasMaxDupeAge), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="CarbonCopy"></span>
 
-Next: [CarbonDelete](CarbonDelete#CarbonDelete), Previous: [CarbonAndQuit](CarbonAndQuit#CarbonAndQuit), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [CarbonDelete](CarbonDelete#CarbonDelete), Previous: [CarbonAndQuit](CarbonAndQuit#CarbonAndQuit), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

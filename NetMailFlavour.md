@@ -1,6 +1,6 @@
 <span id="NetMailFlavour"></span>
 
-Next: [NoRules](NoRules#NoRules), Previous: [LinkMsgBaseDir](LinkMsgBaseDir#LinkMsgBaseDir), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [NoRules](NoRules#NoRules), Previous: [LinkMsgBaseDir](LinkMsgBaseDir#LinkMsgBaseDir), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="Intab"></span>
 
-Next: [MinDiskFreeSpace](MinDiskFreeSpace#MinDiskFreeSpace), Previous: [ImportLog](ImportLog#ImportLog), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [MinDiskFreeSpace](MinDiskFreeSpace#MinDiskFreeSpace), Previous: [ImportLog](ImportLog#ImportLog), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

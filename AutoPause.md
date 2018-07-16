@@ -1,6 +1,6 @@
 <span id="AutoPause"></span>
 
-Next: [AvailList](AvailList#AvailList), Previous: [AutoAreaCreateSubdirs](AutoAreaCreateSubdirs#AutoAreaCreateSubdirs), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [AvailList](AvailList#AvailList), Previous: [AutoAreaCreateSubdirs](AutoAreaCreateSubdirs#AutoAreaCreateSubdirs), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

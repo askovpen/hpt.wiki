@@ -1,6 +1,6 @@
 <span id="CarbonAndQuit"></span>
 
-Next: [CarbonCopy](CarbonCopy#CarbonCopy), Previous: [CarbonAddr](CarbonAddr#CarbonAddr), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [CarbonCopy](CarbonCopy#CarbonCopy), Previous: [CarbonAddr](CarbonAddr#CarbonAddr), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

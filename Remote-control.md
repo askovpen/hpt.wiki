@@ -1,6 +1,6 @@
 <span id="Remote-control"></span>
 
-Previous: [Perl support](Perl-support#Perl-support), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Previous: [Perl support](Perl-support#Perl-support), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -33,4 +33,4 @@ As this function allows remote control of other links’ subscription and option
 
 ------------------------------------------------------------------------
 
-Previous: [Perl support](Perl-support#Perl-support), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Previous: [Perl support](Perl-support#Perl-support), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]

@@ -1,6 +1,6 @@
 <span id="RulesDir"></span>
 
-Next: [StatLog](StatLog#StatLog), Previous: [Outtab](Outtab#Outtab), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [StatLog](StatLog#StatLog), Previous: [Outtab](Outtab#Outtab), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

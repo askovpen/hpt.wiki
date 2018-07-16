@@ -1,6 +1,6 @@
 <span id="IgnoreCapWord"></span>
 
-Next: [IgnoreSeen](IgnoreSeen#IgnoreSeen), Previous: [DisableKludgeRescanned](DisableKludgeRescanned#DisableKludgeRescanned), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [IgnoreSeen](IgnoreSeen#IgnoreSeen), Previous: [DisableKludgeRescanned](DisableKludgeRescanned#DisableKludgeRescanned), Up: [Keywords](Keywords#Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

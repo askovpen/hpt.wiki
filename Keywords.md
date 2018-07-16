@@ -1,6 +1,6 @@
 <span id="Keywords"></span>
 
-Next: [Files and Paths](Files-and-Paths#Files-and-Paths), Previous: [Using config](Using-config#Using-config), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Files and Paths](Files-and-Paths#Files-and-Paths), Previous: [Using config](Using-config#Using-config), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -8,7 +8,7 @@ Next: [Files and Paths](Files-and-Paths#Files-and-Paths), Previous: [Using confi
 
 ### 3.2 General Keywords
 
-HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/index#Top) in Fidoconfig manual.
+HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/Home#Top) in Fidoconfig manual.
 
 |                                                                                 |     |                                                   |
 |---------------------------------------------------------------------------------|-----|---------------------------------------------------|
@@ -47,4 +47,4 @@ HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about lo
 
 ------------------------------------------------------------------------
 
-Next: [Files and Paths](Files-and-Paths#Files-and-Paths), Previous: [Using config](Using-config#Using-config), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Files and Paths](Files-and-Paths#Files-and-Paths), Previous: [Using config](Using-config#Using-config), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]

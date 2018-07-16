@@ -1,6 +1,6 @@
 <span id="Link-Keywords"></span>
 
-Next: [Carbon Copy](Carbon-Copy#Carbon-Copy), Previous: [Files and Paths](Files-and-Paths#Files-and-Paths), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Carbon Copy](Carbon-Copy#Carbon-Copy), Previous: [Files and Paths](Files-and-Paths#Files-and-Paths), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -42,8 +42,8 @@ Next: [Carbon Copy](Carbon-Copy#Carbon-Copy), Previous: [Files and Paths](Files-
 
 [AreafixReportsAttr](../fidoconfig/AreafixReportsAttr#AreafixReportsAttr) in fidoconfig:: set flags to areafix reports for the link
 
-HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/index#Top) in Fidoconfig manual.
+HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/Home#Top) in Fidoconfig manual.
 
 ------------------------------------------------------------------------
 
-Next: [Carbon Copy](Carbon-Copy#Carbon-Copy), Previous: [Files and Paths](Files-and-Paths#Files-and-Paths), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Carbon Copy](Carbon-Copy#Carbon-Copy), Previous: [Files and Paths](Files-and-Paths#Files-and-Paths), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]

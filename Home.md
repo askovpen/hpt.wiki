@@ -129,7 +129,7 @@ Table of Contents
 
 <span id="Top"></span>
 
-Next: [Overview](Overview#Overview), Previous: [(dir)](../dir/index), Up: [(dir)](../dir/index)   \[[Contents](#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Overview](Overview#Overview), Previous: [(dir)](../dir/Home), Up: [(dir)](../dir/Home)   \[[Contents](#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -140,7 +140,7 @@ HPT
 
 This document describes HPT 1.9, a Fidonet Message Tosser for OS/2, Windows, BeOS and Unix.
 
-HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/index#Top) in Fidoconfig manual.
+HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/Home#Top) in Fidoconfig manual.
 
 |                                                                                    |     |                                        |
 |------------------------------------------------------------------------------------|-----|----------------------------------------|
@@ -152,4 +152,4 @@ HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about lo
 
 ------------------------------------------------------------------------
 
-Next: [Overview](Overview#Overview), Previous: [(dir)](../dir/index), Up: [(dir)](../dir/index)   \[[Contents](#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Overview](Overview#Overview), Previous: [(dir)](../dir/Home), Up: [(dir)](../dir/Home)   \[[Contents](#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]

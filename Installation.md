@@ -1,6 +1,6 @@
 <span id="Installation"></span>
 
-Next: [Configuration Reference](Configuration-Reference#Configuration-Reference), Previous: [Overview](Overview#Overview), Up: [Top](index#Top)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Configuration Reference](Configuration-Reference#Configuration-Reference), Previous: [Overview](Overview#Overview), Up: [Top](Home#Top)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

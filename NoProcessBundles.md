@@ -1,6 +1,6 @@
 <span id="NoProcessBundles"></span>
 
-Next: [Origin](Origin#Origin), Previous: [NetmailFlag](NetmailFlag#NetmailFlag), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Origin](Origin#Origin), Previous: [NetmailFlag](NetmailFlag#NetmailFlag), Up: [Keywords](Keywords#Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

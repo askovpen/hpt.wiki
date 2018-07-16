@@ -1,6 +1,6 @@
 <span id="AreafixFromPkt"></span>
 
-Next: [AreasFileNameCase](AreasFileNameCase#AreasFileNameCase), Previous: [AfterUnpack](AfterUnpack#AfterUnpack), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [AreasFileNameCase](AreasFileNameCase#AreasFileNameCase), Previous: [AfterUnpack](AfterUnpack#AfterUnpack), Up: [Keywords](Keywords#Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

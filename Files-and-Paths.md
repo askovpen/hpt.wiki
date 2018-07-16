@@ -1,6 +1,6 @@
 <span id="Files-and-Paths"></span>
 
-Next: [Link Keywords](Link-Keywords#Link-Keywords), Previous: [Keywords](Keywords#Keywords), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Link Keywords](Link-Keywords#Link-Keywords), Previous: [Keywords](Keywords#Keywords), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -8,7 +8,7 @@ Next: [Link Keywords](Link-Keywords#Link-Keywords), Previous: [Keywords](Keyword
 
 ### 3.3 Files and Paths
 
-HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/index#Top) in Fidoconfig manual.
+HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/Home#Top) in Fidoconfig manual.
 
 |                                                                              |     |                                                      |
 |------------------------------------------------------------------------------|-----|------------------------------------------------------|
@@ -32,4 +32,4 @@ HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about lo
 
 ------------------------------------------------------------------------
 
-Next: [Link Keywords](Link-Keywords#Link-Keywords), Previous: [Keywords](Keywords#Keywords), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Link Keywords](Link-Keywords#Link-Keywords), Previous: [Keywords](Keywords#Keywords), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]

@@ -1,6 +1,6 @@
 <span id="Carbon-Copy"></span>
 
-Previous: [Link Keywords](Link-Keywords#Link-Keywords), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Previous: [Link Keywords](Link-Keywords#Link-Keywords), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -131,8 +131,8 @@ specify the external Program to pass netmail msgs to
 ``` menu-comment
 ```
 
-HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/index#Top) in Fidoconfig manual.
+HPT is based on FIDOCONFIG library, so read documentation of FIDOCONFIG about location of config file, keywords ideology and about majority of the keywords, See [Fidoconfig Manual](../fidoconfig/Home#Top) in Fidoconfig manual.
 
 ------------------------------------------------------------------------
 
-Previous: [Link Keywords](Link-Keywords#Link-Keywords), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Previous: [Link Keywords](Link-Keywords#Link-Keywords), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]

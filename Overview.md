@@ -1,6 +1,6 @@
 <span id="Overview"></span>
 
-Next: [Installation](Installation#Installation), Previous: [Top](index#Top), Up: [Top](index#Top)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [Installation](Installation#Installation), Previous: [Top](Home#Top), Up: [Top](Home#Top)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

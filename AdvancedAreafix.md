@@ -1,6 +1,6 @@
 <span id="AdvancedAreafix"></span>
 
-Next: [AllowEmptyPktPwd](AllowEmptyPktPwd#AllowEmptyPktPwd), Previous: [Link Keywords](Link-Keywords#Link-Keywords), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [AllowEmptyPktPwd](AllowEmptyPktPwd#AllowEmptyPktPwd), Previous: [Link Keywords](Link-Keywords#Link-Keywords), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

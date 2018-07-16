@@ -1,6 +1,6 @@
 <span id="PackNetMailOnScan"></span>
 
-Next: [ProcessPkt](ProcessPkt#ProcessPkt), Previous: [Origin](Origin#Origin), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
+Next: [ProcessPkt](ProcessPkt#ProcessPkt), Previous: [Origin](Origin#Origin), Up: [Keywords](Keywords#Keywords)   \[[Contents](Home#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
