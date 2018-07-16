@@ -1,6 +1,6 @@
 <span id="Advanced-Concepts"></span>
 
-Next: [Keyword Index](Keyword-Index.md#Keyword-Index), Previous: [Configuration Reference](Configuration-Reference.md#Configuration-Reference), Up: [Top](index.md#Top)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Keyword Index](Keyword-Index#Keyword-Index), Previous: [Configuration Reference](Configuration-Reference#Configuration-Reference), Up: [Top](index#Top)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -13,11 +13,11 @@ This chapter describes how to use some features... After you have managed to per
 
 |                                                         |     |                                                  |
 |---------------------------------------------------------|-----|--------------------------------------------------|
-| • [Exit](Exit.md#Exit):                               |     | hpt exit codes                                   |
-| • [Suffixes](Suffixes.md#Suffixes):                   |     | renaming suffixes for pkt files                  |
-| • [Netmail](Netmail.md#Netmail):                      |     | defining several netmail areas for several users |
-| • [ZoneGating](ZoneGating.md#ZoneGating):             |     | how zonegating works for echomail                |
-| • [Perl support](Perl-support.md#Perl-support):       |     | Perl support in HPT                              |
-| • [Remote control](Remote-control.md#Remote-control): |     | how remote control using Areafix works           |
+| • [Exit](Exit#Exit):                               |     | hpt exit codes                                   |
+| • [Suffixes](Suffixes#Suffixes):                   |     | renaming suffixes for pkt files                  |
+| • [Netmail](Netmail#Netmail):                      |     | defining several netmail areas for several users |
+| • [ZoneGating](ZoneGating#ZoneGating):             |     | how zonegating works for echomail                |
+| • [Perl support](Perl-support#Perl-support):       |     | Perl support in HPT                              |
+| • [Remote control](Remote-control#Remote-control): |     | how remote control using Areafix works           |
 
 

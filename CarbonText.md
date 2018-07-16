@@ -1,6 +1,6 @@
 <span id="CarbonText"></span>
 
-Next: [CarbonTo](CarbonTo.md#CarbonTo), Previous: [CarbonSubj](CarbonSubj.md#CarbonSubj), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [CarbonTo](CarbonTo#CarbonTo), Previous: [CarbonSubj](CarbonSubj#CarbonSubj), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

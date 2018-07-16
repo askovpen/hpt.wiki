@@ -1,6 +1,6 @@
 <span id="CarbonGroups"></span>
 
-Next: [CarbonKeepSb](CarbonKeepSb.md#CarbonKeepSb), Previous: [CarbonFromArea](CarbonFromArea.md#CarbonFromArea), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [CarbonKeepSb](CarbonKeepSb#CarbonKeepSb), Previous: [CarbonFromArea](CarbonFromArea#CarbonFromArea), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -19,6 +19,6 @@ Example:
 
 With this keyword you can define from which groups messages should be copied. It is wise when you use this keyword together with other selection criteria or else the result will give many messages.
 
-See [CarbonRule](CarbonRule.md#CarbonRule).
+See [CarbonRule](CarbonRule#CarbonRule).
 
 This statement can be repeated.

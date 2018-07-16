@@ -1,6 +1,6 @@
 <span id="SortEchoList"></span>
 
-Next: [TearLine](TearLine.md#TearLine), Previous: [SetConsoleTitle](SetConsoleTitle.md#SetConsoleTitle), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [TearLine](TearLine#TearLine), Previous: [SetConsoleTitle](SetConsoleTitle#SetConsoleTitle), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

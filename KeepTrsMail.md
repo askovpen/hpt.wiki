@@ -1,6 +1,6 @@
 <span id="KeepTrsMail"></span>
 
-Next: [KludgeAreaNetmail](KludgeAreaNetmail.md#KludgeAreaNetmail), Previous: [KeepTrsFiles](KeepTrsFiles.md#KeepTrsFiles), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [KludgeAreaNetmail](KludgeAreaNetmail#KludgeAreaNetmail), Previous: [KeepTrsFiles](KeepTrsFiles#KeepTrsFiles), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

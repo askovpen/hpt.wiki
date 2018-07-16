@@ -1,6 +1,6 @@
 <span id="Download"></span>
 
-Next: [Compiling](Compiling.md#Compiling), Previous: [Installation](Installation.md#Installation), Up: [Installation](Installation.md#Installation)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Compiling](Compiling#Compiling), Previous: [Installation](Installation#Installation), Up: [Installation](Installation#Installation)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

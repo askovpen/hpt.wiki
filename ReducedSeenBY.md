@@ -1,6 +1,6 @@
 <span id="ReducedSeenBY"></span>
 
-Next: [RescanGrp](RescanGrp.md#RescanGrp), Previous: [PktSize](PktSize.md#PktSize), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [RescanGrp](RescanGrp#RescanGrp), Previous: [PktSize](PktSize#PktSize), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

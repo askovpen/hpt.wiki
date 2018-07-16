@@ -1,6 +1,6 @@
 <span id="MsgBaseDir"></span>
 
-Next: [NotValidFileNameChars](NotValidFileNameChars.md#NotValidFileNameChars), Previous: [MinDiskFreeSpace](MinDiskFreeSpace.md#MinDiskFreeSpace), Up: [Files and Paths](Files-and-Paths.md#Files-and-Paths)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [NotValidFileNameChars](NotValidFileNameChars#NotValidFileNameChars), Previous: [MinDiskFreeSpace](MinDiskFreeSpace#MinDiskFreeSpace), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -26,4 +26,4 @@ If you specify the msgbasedir as PASSTHROUGH, the areas will be created as passt
 
 This statement cannot be repeated.
 
-See [LinkMsgBaseDir](LinkMsgBaseDir.md#LinkMsgBaseDir).
+See [LinkMsgBaseDir](LinkMsgBaseDir#LinkMsgBaseDir).

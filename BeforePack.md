@@ -1,6 +1,6 @@
 <span id="BeforePack"></span>
 
-Next: [BundleNameStyle](BundleNameStyle.md#BundleNameStyle), Previous: [AutoPassive](AutoPassive.md#AutoPassive), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [BundleNameStyle](BundleNameStyle#BundleNameStyle), Previous: [AutoPassive](AutoPassive#AutoPassive), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

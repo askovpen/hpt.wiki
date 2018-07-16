@@ -1,6 +1,6 @@
 <span id="KludgeAreaNetmail"></span>
 
-Next: [LinkWithImportLog](LinkWithImportLog.md#LinkWithImportLog), Previous: [KeepTrsMail](KeepTrsMail.md#KeepTrsMail), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [LinkWithImportLog](LinkWithImportLog#LinkWithImportLog), Previous: [KeepTrsMail](KeepTrsMail#KeepTrsMail), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

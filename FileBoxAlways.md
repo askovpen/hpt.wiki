@@ -1,6 +1,6 @@
 <span id="FileBoxAlways"></span>
 
-Next: [LinkBundleNameStyle](LinkBundleNameStyle.md#LinkBundleNameStyle), Previous: [FileBox](FileBox.md#FileBox), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [LinkBundleNameStyle](LinkBundleNameStyle#LinkBundleNameStyle), Previous: [FileBox](FileBox#FileBox), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -20,4 +20,4 @@ Pack to link `FileBox` even if link is not busy. By default outbound is used whe
 
 This statement can only be repeated for different links. Works only for links which have `FileBox` or when `FileBoxesDir` is set.
 
-See [FileBox](FileBox.md#FileBox), See [FileBoxesDir](FileBoxesDir.md#FileBoxesDir).
+See [FileBox](FileBox#FileBox), See [FileBoxesDir](FileBoxesDir#FileBoxesDir).

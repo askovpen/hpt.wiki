@@ -1,6 +1,6 @@
 <span id="Support"></span>
 
-Next: [Credits](Credits.md#Credits), Previous: [Compiling](Compiling.md#Compiling), Up: [Installation](Installation.md#Installation)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Credits](Credits#Credits), Previous: [Compiling](Compiling#Compiling), Up: [Installation](Installation#Installation)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -43,4 +43,4 @@ So here are my addresses if you want to get in contact with me:
 
 ------------------------------------------------------------------------
 
-Next: [Credits](Credits.md#Credits), Previous: [Compiling](Compiling.md#Compiling), Up: [Installation](Installation.md#Installation)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Credits](Credits#Credits), Previous: [Compiling](Compiling#Compiling), Up: [Installation](Installation#Installation)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]

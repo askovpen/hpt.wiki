@@ -1,6 +1,6 @@
 <span id="DupeHistoryDir"></span>
 
-Next: [EchoTossLog](EchoTossLog.md#EchoTossLog), Previous: [DupeBaseType](DupeBaseType.md#DupeBaseType), Up: [Files and Paths](Files-and-Paths.md#Files-and-Paths)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [EchoTossLog](EchoTossLog#EchoTossLog), Previous: [DupeBaseType](DupeBaseType#DupeBaseType), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

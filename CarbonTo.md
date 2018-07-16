@@ -1,6 +1,6 @@
 <span id="CarbonTo"></span>
 
-Next: [ExcludePassthroughCarbon](ExcludePassthroughCarbon.md#ExcludePassthroughCarbon), Previous: [CarbonText](CarbonText.md#CarbonText), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [ExcludePassthroughCarbon](ExcludePassthroughCarbon#ExcludePassthroughCarbon), Previous: [CarbonText](CarbonText#CarbonText), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

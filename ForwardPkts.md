@@ -1,6 +1,6 @@
 <span id="ForwardPkts"></span>
 
-Next: [FileBox](FileBox.md#FileBox), Previous: [Flavour](Flavour.md#Flavour), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [FileBox](FileBox#FileBox), Previous: [Flavour](Flavour#Flavour), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

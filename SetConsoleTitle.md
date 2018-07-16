@@ -1,6 +1,6 @@
 <span id="SetConsoleTitle"></span>
 
-Next: [SortEchoList](SortEchoList.md#SortEchoList), Previous: [SeparateBundles](SeparateBundles.md#SeparateBundles), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [SortEchoList](SortEchoList#SortEchoList), Previous: [SeparateBundles](SeparateBundles#SeparateBundles), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

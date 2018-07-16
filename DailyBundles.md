@@ -1,6 +1,6 @@
 <span id="DailyBundles"></span>
 
-Next: [DenyRescan](DenyRescan.md#DenyRescan), Previous: [AvailList](AvailList.md#AvailList), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [DenyRescan](DenyRescan#DenyRescan), Previous: [AvailList](AvailList#AvailList), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

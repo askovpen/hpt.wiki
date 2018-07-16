@@ -1,6 +1,6 @@
 <span id="DisableKludgeRescanned"></span>
 
-Next: [IgnoreCapWord](IgnoreCapWord.md#IgnoreCapWord), Previous: [DisablePID](DisablePID.md#DisablePID), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [IgnoreCapWord](IgnoreCapWord#IgnoreCapWord), Previous: [DisablePID](DisablePID#DisablePID), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

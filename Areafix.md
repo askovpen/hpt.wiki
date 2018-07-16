@@ -1,6 +1,6 @@
 <span id="Areafix"></span>
 
-Next: [AutoAreaCreateSubdirs](AutoAreaCreateSubdirs.md#AutoAreaCreateSubdirs), Previous: [ArcNetmail](ArcNetmail.md#ArcNetmail), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [AutoAreaCreateSubdirs](AutoAreaCreateSubdirs#AutoAreaCreateSubdirs), Previous: [ArcNetmail](ArcNetmail#ArcNetmail), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

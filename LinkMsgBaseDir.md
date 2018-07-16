@@ -1,6 +1,6 @@
 <span id="LinkMsgBaseDir"></span>
 
-Next: [NetMailFlavour](NetMailFlavour.md#NetMailFlavour), Previous: [LinkGrp](LinkGrp.md#LinkGrp), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [NetMailFlavour](NetMailFlavour#NetMailFlavour), Previous: [LinkGrp](LinkGrp#LinkGrp), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -20,4 +20,4 @@ Same as `MsgBaseDir`, but you can set it for different links. **Do not use it wi
 
 This statement can only be repeated for different links.
 
-See [MsgBaseDir](MsgBaseDir.md#MsgBaseDir).
+See [MsgBaseDir](MsgBaseDir#MsgBaseDir).

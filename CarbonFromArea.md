@@ -1,6 +1,6 @@
 <span id="CarbonFromArea"></span>
 
-Next: [CarbonGroups](CarbonGroups.md#CarbonGroups), Previous: [CarbonFrom](CarbonFrom.md#CarbonFrom), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [CarbonGroups](CarbonGroups#CarbonGroups), Previous: [CarbonFrom](CarbonFrom#CarbonFrom), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -18,7 +18,7 @@ Example:
 
 Only messages that are written in this areas will be copied. Use it in combination with CarbonRule to prevent that all messages from an area are copied.
 
-See [CarbonRule](CarbonRule.md#CarbonRule).
+See [CarbonRule](CarbonRule#CarbonRule).
 
 Another example:
 

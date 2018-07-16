@@ -1,6 +1,6 @@
 <span id="ZoneGating"></span>
 
-Next: [Perl support](Perl-support.md#Perl-support), Previous: [Netmail](Netmail.md#Netmail), Up: [Advanced Concepts](Advanced-Concepts.md#Advanced-Concepts)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Perl support](Perl-support#Perl-support), Previous: [Netmail](Netmail#Netmail), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="Credits"></span>
 
-Previous: [Support](Support.md#Support), Up: [Installation](Installation.md#Installation)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Previous: [Support](Support#Support), Up: [Installation](Installation#Installation)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

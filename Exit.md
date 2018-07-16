@@ -1,6 +1,6 @@
 <span id="Exit"></span>
 
-Next: [Suffixes](Suffixes.md#Suffixes), Previous: [Advanced Concepts](Advanced-Concepts.md#Advanced-Concepts), Up: [Advanced Concepts](Advanced-Concepts.md#Advanced-Concepts)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Suffixes](Suffixes#Suffixes), Previous: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="KeepTrsFiles"></span>
 
-Next: [KeepTrsMail](KeepTrsMail.md#KeepTrsMail), Previous: [IgnoreSeen](IgnoreSeen.md#IgnoreSeen), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [KeepTrsMail](KeepTrsMail#KeepTrsMail), Previous: [IgnoreSeen](IgnoreSeen#IgnoreSeen), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -22,4 +22,4 @@ File route possible with "Att" attribute in message header and file name in subj
 
 This statement cannot be repeated.
 
-See [RouteFile](RouteFile.md#RouteFile).
+See [RouteFile](RouteFile#RouteFile).

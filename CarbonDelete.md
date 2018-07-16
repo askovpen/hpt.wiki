@@ -1,6 +1,6 @@
 <span id="CarbonDelete"></span>
 
-Next: [CarbonExcludeFwdFrom](CarbonExcludeFwdFrom.md#CarbonExcludeFwdFrom), Previous: [CarbonCopy](CarbonCopy.md#CarbonCopy), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [CarbonExcludeFwdFrom](CarbonExcludeFwdFrom#CarbonExcludeFwdFrom), Previous: [CarbonCopy](CarbonCopy#CarbonCopy), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

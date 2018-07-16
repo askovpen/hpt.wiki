@@ -1,6 +1,6 @@
 <span id="Netmail"></span>
 
-Next: [ZoneGating](ZoneGating.md#ZoneGating), Previous: [Suffixes](Suffixes.md#Suffixes), Up: [Advanced Concepts](Advanced-Concepts.md#Advanced-Concepts)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [ZoneGating](ZoneGating#ZoneGating), Previous: [Suffixes](Suffixes#Suffixes), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

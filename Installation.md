@@ -1,6 +1,6 @@
 <span id="Installation"></span>
 
-Next: [Configuration Reference](Configuration-Reference.md#Configuration-Reference), Previous: [Overview](Overview.md#Overview), Up: [Top](index.md#Top)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Configuration Reference](Configuration-Reference#Configuration-Reference), Previous: [Overview](Overview#Overview), Up: [Top](index#Top)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -21,9 +21,9 @@ I suppose, that you already has compiled binaries. If not - read "Download" or "
 
 |                                          |     |                                                                   |
 |------------------------------------------|-----|-------------------------------------------------------------------|
-| • [Download](Download.md#Download):    |     | Download the Source Code & Binary Files                           |
-| • [Compiling](Compiling.md#Compiling): |     | How to compile the source code                                    |
-| • [Support](Support.md#Support):       |     | Support, Contacting the Author, Reporting Bugs, Contributing Code |
-| • [Credits](Credits.md#Credits):       |     | Credits                                                           |
+| • [Download](Download#Download):    |     | Download the Source Code & Binary Files                           |
+| • [Compiling](Compiling#Compiling): |     | How to compile the source code                                    |
+| • [Support](Support#Support):       |     | Support, Contacting the Author, Reporting Bugs, Contributing Code |
+| • [Credits](Credits#Credits):       |     | Credits                                                           |
 
 

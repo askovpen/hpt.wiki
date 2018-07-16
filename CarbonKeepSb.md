@@ -1,6 +1,6 @@
 <span id="CarbonKeepSb"></span>
 
-Next: [CarbonKludge](CarbonKludge.md#CarbonKludge), Previous: [CarbonGroups](CarbonGroups.md#CarbonGroups), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [CarbonKludge](CarbonKludge#CarbonKludge), Previous: [CarbonGroups](CarbonGroups#CarbonGroups), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

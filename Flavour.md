@@ -1,6 +1,6 @@
 <span id="Flavour"></span>
 
-Next: [ForwardPkts](ForwardPkts.md#ForwardPkts), Previous: [EchoMailFlavour](EchoMailFlavour.md#EchoMailFlavour), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [ForwardPkts](ForwardPkts#ForwardPkts), Previous: [EchoMailFlavour](EchoMailFlavour#EchoMailFlavour), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

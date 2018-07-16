@@ -1,6 +1,6 @@
 <span id="RescanLimit"></span>
 
-Next: [SendNotifyMessages](SendNotifyMessages.md#SendNotifyMessages), Previous: [RescanGrp](RescanGrp.md#RescanGrp), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [SendNotifyMessages](SendNotifyMessages#SendNotifyMessages), Previous: [RescanGrp](RescanGrp#RescanGrp), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

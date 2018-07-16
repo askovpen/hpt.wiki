@@ -1,6 +1,6 @@
 <span id="BundleNameStyle"></span>
 
-Next: [DefArcmailSize](DefArcmailSize.md#DefArcmailSize), Previous: [BeforePack](BeforePack.md#BeforePack), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [DefArcmailSize](DefArcmailSize#DefArcmailSize), Previous: [BeforePack](BeforePack#BeforePack), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -34,14 +34,14 @@ the same as addrDiff but tries to use lower free numbers of extension in case wh
 the same as addrsCRC32 but tryes to use lower free numbers of extension in case when all higher numbers are already busy.
 
 `Amiga)`  
-Amiga Style Outbound (ASO). Bundles are created in [outbound](../fidoconfig/outbound.md#outbound) in FidoConfig Manual directory like this:
+Amiga Style Outbound (ASO). Bundles are created in [outbound](../fidoconfig/outbound#outbound) in FidoConfig Manual directory like this:
 
 ``` example
 2.5000.117.1.hut
 2.5000.117.1.mo0
 ```
 
-If [SeparateBundles](SeparateBundles.md#SeparateBundles) is `on` and [packer](../fidoconfig/packer.md#packer) in FidoConfig Manual not defined, pkt is moved to `2.5000.117.1.sep` directory.
+If [SeparateBundles](SeparateBundles#SeparateBundles) is `on` and [packer](../fidoconfig/packer#packer) in FidoConfig Manual not defined, pkt is moved to `2.5000.117.1.sep` directory.
 
 Extensions & prefixes in flo files are created as in `addrDiffAlways` algorithm.
 
@@ -49,4 +49,4 @@ Default value is `timeStamp`
 
 This statement cannot be repeated.
 
-See also [LinkBundleNameStyle](LinkBundleNameStyle.md#LinkBundleNameStyle).
+See also [LinkBundleNameStyle](LinkBundleNameStyle#LinkBundleNameStyle).

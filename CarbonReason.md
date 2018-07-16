@@ -1,6 +1,6 @@
 <span id="CarbonReason"></span>
 
-Next: [CarbonRule](CarbonRule.md#CarbonRule), Previous: [CarbonOut](CarbonOut.md#CarbonOut), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [CarbonRule](CarbonRule#CarbonRule), Previous: [CarbonOut](CarbonOut#CarbonOut), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

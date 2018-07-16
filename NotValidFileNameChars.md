@@ -1,6 +1,6 @@
 <span id="NotValidFileNameChars"></span>
 
-Next: [Outtab](Outtab.md#Outtab), Previous: [MsgBaseDir](MsgBaseDir.md#MsgBaseDir), Up: [Files and Paths](Files-and-Paths.md#Files-and-Paths)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Outtab](Outtab#Outtab), Previous: [MsgBaseDir](MsgBaseDir#MsgBaseDir), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

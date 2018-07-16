@@ -1,6 +1,6 @@
 <span id="Outtab"></span>
 
-Next: [RulesDir](RulesDir.md#RulesDir), Previous: [NotValidFileNameChars](NotValidFileNameChars.md#NotValidFileNameChars), Up: [Files and Paths](Files-and-Paths.md#Files-and-Paths)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [RulesDir](RulesDir#RulesDir), Previous: [NotValidFileNameChars](NotValidFileNameChars#NotValidFileNameChars), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

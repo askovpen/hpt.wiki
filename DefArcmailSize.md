@@ -1,6 +1,6 @@
 <span id="DefArcmailSize"></span>
 
-Next: [DisableTID](DisableTID.md#DisableTID), Previous: [BundleNameStyle](BundleNameStyle.md#BundleNameStyle), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [DisableTID](DisableTID#DisableTID), Previous: [BundleNameStyle](BundleNameStyle#BundleNameStyle), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

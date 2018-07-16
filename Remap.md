@@ -1,6 +1,6 @@
 <span id="Remap"></span>
 
-Next: [Route](Route.md#Route), Previous: [RecodeMsgBase](RecodeMsgBase.md#RecodeMsgBase), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Route](Route#Route), Previous: [RecodeMsgBase](RecodeMsgBase#RecodeMsgBase), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="AreafixFromPkt"></span>
 
-Next: [AreasFileNameCase](AreasFileNameCase.md#AreasFileNameCase), Previous: [AfterUnpack](AfterUnpack.md#AfterUnpack), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [AreasFileNameCase](AreasFileNameCase#AreasFileNameCase), Previous: [AfterUnpack](AfterUnpack#AfterUnpack), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -20,4 +20,4 @@ Process areafix requests on the fly. Check "areafix", "areamgr" & "hpt" keywords
 
 This statement cannot be repeated.
 
-See [RobotNames](../fidoconfig/RobotNames.md#RobotNames) in fidoconfig.
+See [RobotNames](../fidoconfig/RobotNames#RobotNames) in fidoconfig.

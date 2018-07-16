@@ -1,6 +1,6 @@
 <span id="AllowRemoteControl"></span>
 
-Next: [ArcmailSize](ArcmailSize.md#ArcmailSize), Previous: [AllowPktAddrDiffer](AllowPktAddrDiffer.md#AllowPktAddrDiffer), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [ArcmailSize](ArcmailSize#ArcmailSize), Previous: [AllowPktAddrDiffer](AllowPktAddrDiffer#AllowPktAddrDiffer), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

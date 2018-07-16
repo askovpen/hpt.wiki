@@ -1,6 +1,6 @@
 <span id="ArcmailSize"></span>
 
-Next: [ArcNetmail](ArcNetmail.md#ArcNetmail), Previous: [AllowRemoteControl](AllowRemoteControl.md#AllowRemoteControl), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [ArcNetmail](ArcNetmail#ArcNetmail), Previous: [AllowRemoteControl](AllowRemoteControl#AllowRemoteControl), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

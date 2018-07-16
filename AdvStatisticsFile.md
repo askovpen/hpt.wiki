@@ -1,6 +1,6 @@
 <span id="AdvStatisticsFile"></span>
 
-Next: [AreasMaxDupeAge](AreasMaxDupeAge.md#AreasMaxDupeAge), Previous: [Files and Paths](Files-and-Paths.md#Files-and-Paths), Up: [Files and Paths](Files-and-Paths.md#Files-and-Paths)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [AreasMaxDupeAge](AreasMaxDupeAge#AreasMaxDupeAge), Previous: [Files and Paths](Files-and-Paths#Files-and-Paths), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

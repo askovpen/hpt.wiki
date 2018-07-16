@@ -1,6 +1,6 @@
 <span id="ExcludePassthroughCarbon"></span>
 
-Next: [NetmailExtern](NetmailExtern.md#NetmailExtern), Previous: [CarbonTo](CarbonTo.md#CarbonTo), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [NetmailExtern](NetmailExtern#NetmailExtern), Previous: [CarbonTo](CarbonTo#CarbonTo), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

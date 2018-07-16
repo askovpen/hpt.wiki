@@ -1,6 +1,6 @@
 <span id="RouteMail"></span>
 
-Next: [SeparateBundles](SeparateBundles.md#SeparateBundles), Previous: [RouteFile](RouteFile.md#RouteFile), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [SeparateBundles](SeparateBundles#SeparateBundles), Previous: [RouteFile](RouteFile#RouteFile), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

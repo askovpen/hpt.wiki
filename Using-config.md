@@ -1,6 +1,6 @@
 <span id="Using-config"></span>
 
-Next: [Keywords](Keywords.md#Keywords), Previous: [Configuration Reference](Configuration-Reference.md#Configuration-Reference), Up: [Configuration Reference](Configuration-Reference.md#Configuration-Reference)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Keywords](Keywords#Keywords), Previous: [Configuration Reference](Configuration-Reference#Configuration-Reference), Up: [Configuration Reference](Configuration-Reference#Configuration-Reference)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

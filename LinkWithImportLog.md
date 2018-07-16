@@ -1,6 +1,6 @@
 <span id="LinkWithImportLog"></span>
 
-Next: [NetmailFlag](NetmailFlag.md#NetmailFlag), Previous: [KludgeAreaNetmail](KludgeAreaNetmail.md#KludgeAreaNetmail), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [NetmailFlag](NetmailFlag#NetmailFlag), Previous: [KludgeAreaNetmail](KludgeAreaNetmail#KludgeAreaNetmail), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

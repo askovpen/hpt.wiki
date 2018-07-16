@@ -1,6 +1,6 @@
 <span id="AreasFileNameCase"></span>
 
-Next: [AutoPassive](AutoPassive.md#AutoPassive), Previous: [AreafixFromPkt](AreafixFromPkt.md#AreafixFromPkt), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [AutoPassive](AutoPassive#AutoPassive), Previous: [AreafixFromPkt](AreafixFromPkt#AreafixFromPkt), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

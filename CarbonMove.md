@@ -1,6 +1,6 @@
 <span id="CarbonMove"></span>
 
-Next: [CarbonOut](CarbonOut.md#CarbonOut), Previous: [CarbonKludge](CarbonKludge.md#CarbonKludge), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [CarbonOut](CarbonOut#CarbonOut), Previous: [CarbonKludge](CarbonKludge#CarbonKludge), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -26,4 +26,4 @@ Unlike `CarbonCopy` msg gets moved, not copied into this area.
 
 This statement can be placed after different carbon{Addr|To|From|Kludge|Subj|Text} statements.
 
-See [CarbonCopy](CarbonCopy.md#CarbonCopy).
+See [CarbonCopy](CarbonCopy#CarbonCopy).

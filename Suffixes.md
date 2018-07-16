@@ -1,6 +1,6 @@
 <span id="Suffixes"></span>
 
-Next: [Netmail](Netmail.md#Netmail), Previous: [Exit](Exit.md#Exit), Up: [Advanced Concepts](Advanced-Concepts.md#Advanced-Concepts)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Netmail](Netmail#Netmail), Previous: [Exit](Exit#Exit), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="TempInbound"></span>
 
-Next: [TempOutbound](TempOutbound.md#TempOutbound), Previous: [StatLog](StatLog.md#StatLog), Up: [Files and Paths](Files-and-Paths.md#Files-and-Paths)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [TempOutbound](TempOutbound#TempOutbound), Previous: [StatLog](StatLog#StatLog), Up: [Files and Paths](Files-and-Paths#Files-and-Paths)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

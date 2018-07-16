@@ -1,6 +1,6 @@
 <span id="Route"></span>
 
-Next: [RouteFile](RouteFile.md#RouteFile), Previous: [Remap](Remap.md#Remap), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [RouteFile](RouteFile#RouteFile), Previous: [Remap](Remap#Remap), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

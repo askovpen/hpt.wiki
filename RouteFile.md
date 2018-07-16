@@ -1,6 +1,6 @@
 <span id="RouteFile"></span>
 
-Next: [RouteMail](RouteMail.md#RouteMail), Previous: [Route](Route.md#Route), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [RouteMail](RouteMail#RouteMail), Previous: [Route](Route#Route), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

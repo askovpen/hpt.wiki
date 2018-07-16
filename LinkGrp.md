@@ -1,6 +1,6 @@
 <span id="LinkGrp"></span>
 
-Next: [LinkMsgBaseDir](LinkMsgBaseDir.md#LinkMsgBaseDir), Previous: [LinkBundleNameStyle](LinkBundleNameStyle.md#LinkBundleNameStyle), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [LinkMsgBaseDir](LinkMsgBaseDir#LinkMsgBaseDir), Previous: [LinkBundleNameStyle](LinkBundleNameStyle#LinkBundleNameStyle), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -26,6 +26,6 @@ In this exmaple:
 
 3) this link can delete echo areas with `-g INTERNATIONAL` group if `AdvancedAreafix` is enabled for this link.
 
-See [AdvancedAreafix](AdvancedAreafix.md#AdvancedAreafix).
+See [AdvancedAreafix](AdvancedAreafix#AdvancedAreafix).
 
 This statement can only be repeated for different links.

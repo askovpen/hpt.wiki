@@ -1,6 +1,6 @@
 <span id="SeparateBundles"></span>
 
-Next: [SetConsoleTitle](SetConsoleTitle.md#SetConsoleTitle), Previous: [RouteMail](RouteMail.md#RouteMail), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [SetConsoleTitle](SetConsoleTitle#SetConsoleTitle), Previous: [RouteMail](RouteMail#RouteMail), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="AddToSeen"></span>
 
-Next: [AfterUnpack](AfterUnpack.md#AfterUnpack), Previous: [Keywords](Keywords.md#Keywords), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [AfterUnpack](AfterUnpack#AfterUnpack), Previous: [Keywords](Keywords#Keywords), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

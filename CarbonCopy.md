@@ -1,6 +1,6 @@
 <span id="CarbonCopy"></span>
 
-Next: [CarbonDelete](CarbonDelete.md#CarbonDelete), Previous: [CarbonAndQuit](CarbonAndQuit.md#CarbonAndQuit), Up: [Carbon Copy](Carbon-Copy.md#Carbon-Copy)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [CarbonDelete](CarbonDelete#CarbonDelete), Previous: [CarbonAndQuit](CarbonAndQuit#CarbonAndQuit), Up: [Carbon Copy](Carbon-Copy#Carbon-Copy)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -24,4 +24,4 @@ Note: You cannot carbonCopy a message from EchoArea to NetmailArea and vice vers
 
 This statement can be placed after different carbon{Addr|To|From|Kludge|Subj|Text} statements.
 
-See [CarbonMove](CarbonMove.md#CarbonMove).
+See [CarbonMove](CarbonMove#CarbonMove).

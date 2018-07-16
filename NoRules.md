@@ -1,6 +1,6 @@
 <span id="NoRules"></span>
 
-Next: [PackAka](PackAka.md#PackAka), Previous: [NetMailFlavour](NetMailFlavour.md#NetMailFlavour), Up: [Link Keywords](Link-Keywords.md#Link-Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [PackAka](PackAka#PackAka), Previous: [NetMailFlavour](NetMailFlavour#NetMailFlavour), Up: [Link Keywords](Link-Keywords#Link-Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="DisableTID"></span>
 
-Next: [DisablePID](DisablePID.md#DisablePID), Previous: [DefArcmailSize](DefArcmailSize.md#DefArcmailSize), Up: [Keywords](Keywords.md#Keywords)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [DisablePID](DisablePID#DisablePID), Previous: [DefArcmailSize](DefArcmailSize#DefArcmailSize), Up: [Keywords](Keywords#Keywords)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 

@@ -1,6 +1,6 @@
 <span id="Perl-support"></span>
 
-Next: [Remote control](Remote-control.md#Remote-control), Previous: [ZoneGating](ZoneGating.md#ZoneGating), Up: [Advanced Concepts](Advanced-Concepts.md#Advanced-Concepts)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Remote control](Remote-control#Remote-control), Previous: [ZoneGating](ZoneGating#ZoneGating), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
 
 ------------------------------------------------------------------------
 
@@ -162,4 +162,4 @@ Set $change to update $text, $subject, $fromaddr, $toaddr, $fromname, $toname, $
 
 ------------------------------------------------------------------------
 
-Next: [Remote control](Remote-control.md#Remote-control), Previous: [ZoneGating](ZoneGating.md#ZoneGating), Up: [Advanced Concepts](Advanced-Concepts.md#Advanced-Concepts)   \[[Contents](index.md#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index.md#Keyword-Index "Index")\]
+Next: [Remote control](Remote-control#Remote-control), Previous: [ZoneGating](ZoneGating#ZoneGating), Up: [Advanced Concepts](Advanced-Concepts#Advanced-Concepts)   \[[Contents](index#SEC_Contents "Table of contents")\]\[[Index](Keyword-Index#Keyword-Index "Index")\]
